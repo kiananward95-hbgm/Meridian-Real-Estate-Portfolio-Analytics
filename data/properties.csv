@@ -1,0 +1,21 @@
+property_id,property_name,city,state,market
+1,Oakwood Charlotte,Charlotte,NC,Charlotte
+2,Parkside Charlotte,Charlotte,NC,Charlotte
+3,Riverside Charlotte,Charlotte,NC,Charlotte
+4,Cedar Grove Charlotte,Charlotte,NC,Charlotte
+5,Oakwood Atlanta,Atlanta,GA,Atlanta
+6,Parkside Atlanta,Atlanta,GA,Atlanta
+7,Riverside Atlanta,Atlanta,GA,Atlanta
+8,Cedar Grove Atlanta,Atlanta,GA,Atlanta
+9,Oakwood Gainesville,Gainesville,FL,Gainesville
+10,Parkside Gainesville,Gainesville,FL,Gainesville
+11,Riverside Gainesville,Gainesville,FL,Gainesville
+12,Cedar Grove Gainesville,Gainesville,FL,Gainesville
+13,Oakwood Tampa,Tampa,FL,Tampa
+14,Parkside Tampa,Tampa,FL,Tampa
+15,Riverside Tampa,Tampa,FL,Tampa
+16,Cedar Grove Tampa,Tampa,FL,Tampa
+17,Oakwood Orlando,Orlando,FL,Orlando
+18,Parkside Orlando,Orlando,FL,Orlando
+19,Riverside Orlando,Orlando,FL,Orlando
+20,Cedar Grove Orlando,Orlando,FL,Orlando
